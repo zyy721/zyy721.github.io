@@ -327,5 +327,13 @@
       <figcaption id="figure-caption"></figcaption>
     </figure>
   </dialog>
+  <script>
+    if (location.origin === "https://zyy721.github.io") {
+      const beacon = document.createElement("script");
+      beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+      beacon.dataset.cfBeacon = '{"token":"67aa7fd898734f5abdf92e576ebd6aba","spa":false}';
+      document.body.append(beacon);
+    }
+  </script>
 </body>
 </html>
